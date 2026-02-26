@@ -631,7 +631,7 @@ class PrintExpData:
         if exp == None: return (exp,)
 
         cuted_list = []
-        e = exp.exp * 1000
+        e = exp.e * 1000
         for idx in range(21):
             for r in range(3):
                 a = abs(e[0, idx, r])
